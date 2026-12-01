@@ -41,7 +41,7 @@ Install https://github.com/JuneYaooo/rea-toon, then break down this short drama:
 
 エージェントが CLI をインストールし、ワークフロー（[skills/rea-toon/SKILL.md](../skills/rea-toon/SKILL.md)）を学んで、最後まで実行します。ffmpeg と Python 3.10 以降が必要です。
 
-**エージェント向けプラグイン。** Codex または Claude Code で `JuneYaooo/rea-toon` をマーケットプレイスに追加し、`rea-toon@rea-toon` をインストールします。初回はエージェントに CLI のセットアップを依頼してください。
+**エージェント向けプラグイン。** Codex または Claude Code で `JuneYaooo/rea-toon` をマーケットプレイスに追加し、`rea-toon@rea-toon` をインストールします。Claude Code では、プラグインの詳細パネルでインストール範囲を選択します。初回はエージェントに CLI のセットアップを依頼してください。
 
 **画像を見る能力（ビジョン）が必須です。** 分解ではすべてのショットを見るため、次のいずれか少なくとも 1 つが必要です：画像を見られるエージェント（Claude Code と Codex はどちらも対応しています）、または rea-toon 用に設定した OpenAI 互換 API のビジョンモデル（Gemini、Doubao、Qwen-VL など）。デフォルトではエージェント自身が回答するため、キーは不要です。長いシリーズ（数十話から数百話）の場合は API モデルを設定してください：呼び出しごとの課金で、並列に実行されます。
 
