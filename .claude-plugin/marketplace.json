@@ -1,0 +1,13 @@
+{
+  "name": "rea-toon",
+  "owner": {
+    "name": "JuneYaooo"
+  },
+  "plugins": [
+    {
+      "name": "rea-toon",
+      "source": "./",
+      "description": "Break down local short dramas into scripts, shot lists, and VIDEO.md."
+    }
+  ]
+}

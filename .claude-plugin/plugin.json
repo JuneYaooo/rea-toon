@@ -1,0 +1,11 @@
+{
+  "name": "rea-toon",
+  "version": "0.1.0",
+  "description": "Break down local short dramas into scripts, shot lists, and VIDEO.md.",
+  "author": {
+    "name": "JuneYaooo"
+  },
+  "homepage": "https://github.com/JuneYaooo/rea-toon",
+  "repository": "https://github.com/JuneYaooo/rea-toon",
+  "license": "PolyForm-Noncommercial-1.0.0"
+}

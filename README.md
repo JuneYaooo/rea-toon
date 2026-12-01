@@ -41,6 +41,8 @@ Install https://github.com/JuneYaooo/rea-toon, then break down this short drama:
 
 The agent installs the CLI, learns the workflow ([skills/rea-toon/SKILL.md](skills/rea-toon/SKILL.md)) and runs it to the end. You need ffmpeg and Python 3.10+.
 
+**Agent plugin.** Add `JuneYaooo/rea-toon` as a marketplace in Codex or Claude Code, then install `rea-toon@rea-toon`. Ask the agent to set up the CLI the first time you use the skill.
+
 **Vision is required.** The breakdown looks at every shot, so you need at least one of these: an agent that can see images (Claude Code and Codex both can), or a vision model with an OpenAI-compatible API configured for rea-toon (Gemini, Doubao, Qwen-VL…). By default the agent answers itself and no key is needed; for a long series (dozens or hundreds of episodes), configure the API model: billed per call, and it runs in parallel.
 
 **Breaking down a drama uses a lot of tokens**: every episode means looking at dozens of frame grids, about 30 vision calls. For a series, try 5 episodes first to see the results and the cost, then go on with the rest (the agent can break down just the first 5).

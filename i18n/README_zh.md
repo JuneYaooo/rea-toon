@@ -40,6 +40,8 @@ rea-toon 是给 AI agent 用的。打开 Claude Code、Codex 这类能跑命令�
 
 agent 会自己装好命令行工具，读懂拆解流程（[skills/rea-toon/SKILL.md](../skills/rea-toon/SKILL.md)），然后一路跑完。电脑上需要有 ffmpeg 和 Python 3.10 以上。
 
+**Agent 插件。** 在 Codex 或 Claude Code 中添加 `JuneYaooo/rea-toon` 插件市场，再安装 `rea-toon@rea-toon`。第一次使用时，让 agent 安装命令行工具。
+
 **必须能看图。** 拆解要看每一镜的画面，所以两者至少要有一个：你用的 agent 本身能看图（Claude Code、Codex 都可以），或者给 rea-toon 配一个能看图的接口模型（兼容 OpenAI 接口的都行，比如 Gemini、豆包、Qwen-VL）。默认由 agent 自己看图作答，不用配密钥；几十上百集的长剧建议配接口模型，按次计费，可以并发跑。
 
 **短剧拆解比较耗 token**：每集要看几十张画面拼图，一集大约 30 次看图调用。整部剧建议先拆 5 集试试，看看效果和花费，再接着拆后面的集（agent 会帮你只拆前 5 集）。
