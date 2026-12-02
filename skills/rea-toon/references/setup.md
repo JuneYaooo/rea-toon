@@ -8,6 +8,8 @@ pip install -e .                                          # Python ≥ 3.10，�
 pip install git+https://github.com/JuneYaooo/rea-video    # 切镜、人声 / 配乐分轨
 ```
 
+以插件方式装的 skill 也照上面另外 clone 一份来装命令行工具，不要在插件目录里 `pip install -e`：插件升级或卸载时那个目录会变，命令就跑不起来了。
+
 本仓库不允许商用（PolyForm Noncommercial 1.0.0，见 LICENSE）；用户要拿去做商业用途时，提醒他先找作者授权。
 
 ## 密钥
